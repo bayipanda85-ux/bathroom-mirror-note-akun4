@@ -8,8 +8,10 @@ Deterministic, no network, no input files.
 import os
 
 # Three beats, sticky-note style: kindness first, honesty second,
-# then the line that lets both stand. Environment overrides can restick
-# the note with different beats; defaults are the entered line.
+# then the line that lets both stand. The order is the joke: a plain
+# compliment would be forgettable, and the spinach alone would sting.
+# Environment overrides can restick the note with different beats;
+# defaults are the entered line.
 COMPLIMENT = os.environ.get("ENTRY_COMPLIMENT", "You look great.")
 OBSERVATION = os.environ.get(
     "ENTRY_OBSERVATION", "Also, there's spinach in your teeth."
